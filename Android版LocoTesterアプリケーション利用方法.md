@@ -6,6 +6,10 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 
 [LocoSDK Android Manual](https://github.com/beacrewjp/loco-sdk-android-distribution/wiki)
 
+## Loco管理画面マニュアル
+
+ご契約後にLoco管理画面マニュアルは配布しております。
+
 ## SDK SECRETキーの取得
 
 1. 管理画面にアクセスしログインしてください（※ログイン情報はご契約時にお渡し）
