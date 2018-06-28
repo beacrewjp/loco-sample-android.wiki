@@ -110,15 +110,15 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 7. IN ACTION枠にて、 Actionsにて作成を行なったアクションを選択
 5. 画面上の保存ボタンをクリックし設定保存
 
-#### 画面入力例1
+#### 画面入力例1（利用クラスタ設定）
 
 ![eca16903-01ba-4f76-a84b-591d7968bb11-2](https://user-images.githubusercontent.com/3189751/42010950-12879040-7acc-11e8-9fc6-16b274c5cafa.png)
 
-#### 画面入力例2
+#### 画面入力例2（利用ビーコン設定）
 
 ![fc4167a8-2333-4c00-87d5-2c0febbd4a41-2](https://user-images.githubusercontent.com/3189751/42011016-632e0d8a-7acc-11e8-8abf-2a611bc94532.png)
 
-#### 画面入力例3
+#### 画面入力例3（リージョンアクション設定）
 
 ![1c175d7a-8dbc-4378-a8f2-dfcb5c776d03-2](https://user-images.githubusercontent.com/3189751/42011071-b59b0de8-7acc-11e8-9914-0ba09f427032.png)
 
