@@ -33,7 +33,7 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 1. メニューよりAppsを選択し、画面内のCreateボタンをクリック
 2. NAME（アプリケーション名）を入力
 3. PLAN（プラン）を選択
-4. BUNDLE ID (iOS, Android)を入力
+4. BUNDLE ID (iOS:`jp.beacrew.LocoTester`, Android:`jp.beacrew.locotester`)を入力
 5. 保存
 
 #### 画面入力例
