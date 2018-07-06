@@ -2,29 +2,15 @@
 
 LocoTesterアプリケーションは、LocoSDKについて一通りの機能を確認可能なアプリケーションとなっており、LocoSDKの実装例としても、ご利用頂けます。
 
-## LocoSDKマニュアルリンク
+## 動作までのフロー
 
-[LocoSDK Android Manual](https://github.com/beacrewjp/loco-sdk-android-distribution/wiki)
+前提条件として、Locoの利用契約が終了しているお客様を対象としております。
 
-## Loco管理画面マニュアル
-
-ご契約後にLoco管理画面マニュアルは配布しております。
-
-## SDK SECRETキーの取得
-
-1. 管理画面にアクセスしログインしてください（※ログイン情報はご契約時にお渡し）
-2. メニューよりAppsを選択の上、新規作成
-3. 作成後、一覧より該当のアプリケーションを選択
-4. 以下、詳細画面にて`SDK SECRET`をクリップボードにコピーします。
-
-<img width="1679" alt="_2018-06-25_14_21_36-2" src="https://user-images.githubusercontent.com/3189751/41831925-b68f88ea-7884-11e8-80ee-9a849dcbe465.png">
-
-## SDK SECRETキーの設定
-
-`/LocoTester/app/src/main/java/jp/beacrew/locotester/MainActivity.java`
-
-    // 以下"ENTER YOUR SDK SECRET"へ前段「SDK SECRETキーの取得」で取得したキーを入力してください
-    line52: private String APIKEY ="ENTER YOUR SDK SECRET";
+1. 管理画面で設定を行う
+2. ビーコンの準備を行う
+3. SDK SECRETを取得
+4. TutorialアプリケーションへSDK SECRETを設定
+5. ビルド -> 動作（Beacon電波を拾う為には実機が必要です）
 
 ## アプリケーションを動作させる為の管理画面設定例
 
@@ -122,7 +108,7 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 
 ![1c175d7a-8dbc-4378-a8f2-dfcb5c776d03-2](https://user-images.githubusercontent.com/3189751/42011071-b59b0de8-7acc-11e8-9914-0ba09f427032.png)
 
-## ビーコンの用意
+## 2.ビーコンの用意
 
 ### ビーコンを利用する場合
 
@@ -134,8 +120,46 @@ E-MAIL：support@beacrew.jp
 iOS,Androidの各ストアにて、BLE Scanner, Beacon Simulator等のビーコンシミュレーターアプリをダウンロードし
 UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行なってください。
 
-## アプリケーション起動
+## 3.SDK SECRETの取得
 
-アプリケーションを実機にてビルドすることで、LocoTesterアプリケーションが起動し
+1. 管理画面にアクセスしログインしてください（※ログイン情報はご契約時にお渡し）
+2. メニューよりAppsを選択の上、新規作成
+3. 作成後、一覧より該当のアプリケーションを選択
+4. 以下、詳細画面にて`SDK SECRET`をクリップボードにコピーします。
+
+<img width="1679" alt="_2018-06-25_14_21_36-2" src="https://user-images.githubusercontent.com/3189751/41831925-b68f88ea-7884-11e8-80ee-9a849dcbe465.png">
+
+## 4.SDK SECRETの設定
+
+`/LocoTester/app/src/main/java/jp/beacrew/locotester/MainActivity.java`
+
+    // 以下"ENTER YOUR SDK SECRET"へ前段「SDK SECRETキーの取得」で取得したキーを入力してください
+    line52: private String APIKEY ="ENTER YOUR SDK SECRET";
+
+## 5.アプリケーション起動
+
+アプリケーションを実機にてビルドし、LocoTesterアプリケーションを起動します。
 ビーコン電波を拾うことで、捉えたビーコンの情報や設定したアクションなどがログ画面に表示されます。
 また、管理画面にて設定等を変更することで、動作の変化を確認することが可能です。
+
+1. 起動後  
+![screenshot_20180706-144844](https://user-images.githubusercontent.com/3189751/42368372-d6a25e1c-8141-11e8-868d-90d7739dfe4e.png)
+
+2. 「初期化」ボタンをクリック  
+![screenshot_20180706-144932](https://user-images.githubusercontent.com/3189751/42368373-d6cca938-8141-11e8-893d-a9cf6f151236.png)
+
+3. 「Scan開始」ボタンをクリック。ビーコン電波をキャッチするとログが出力されます  
+![screenshot_20180706-144942](https://user-images.githubusercontent.com/3189751/42368375-d7038124-8141-11e8-83b4-6612c279cb9c.png)
+
+4. 「情報」ボタンをクリックすると、サーバから取得した各種設定値の閲覧が可能です。  
+![screenshot_20180706-144950](https://user-images.githubusercontent.com/3189751/42368378-d72f4142-8141-11e8-9bda-e311dafb1f87.png)
+
+## その他
+
+### Loco管理画面マニュアル
+
+ご契約後にLoco管理画面マニュアルは配布しております。
+
+### LocoSDKマニュアルリンク
+
+[LocoSDK Android Manual](https://github.com/beacrewjp/loco-sdk-android-distribution/wiki)
