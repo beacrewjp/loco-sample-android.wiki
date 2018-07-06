@@ -9,7 +9,7 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 1. 管理画面で設定を行う
 2. ビーコンの準備を行う
 3. SDK SECRETを取得
-4. TutorialアプリケーションへSDK SECRETを設定
+4. LocoTesterアプリケーションへSDK SECRETを設定
 5. ビルド -> 動作（Beacon電波を拾う為には実機が必要です）
 
 ## アプリケーションを動作させる為の管理画面設定例
