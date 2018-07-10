@@ -10,7 +10,8 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 2. ビーコンの準備を行う
 3. SDK SECRETを取得
 4. LocoTesterアプリケーションへSDK SECRETを設定
-5. ビルド -> 動作（Beacon電波を拾う為には実機が必要です）
+5. Gradleファイルの編集
+6. ビルド -> 動作（Beacon電波を拾う為には実機が必要です）
 
 ## アプリケーションを動作させる為の管理画面設定例
 
@@ -136,7 +137,14 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
     // 以下"ENTER YOUR SDK SECRET"へ前段「SDK SECRETキーの取得」で取得したキーを入力してください
     line52: private String APIKEY ="ENTER YOUR SDK SECRET";
 
-## 5.アプリケーション起動
+## 5.gradleファイルの設定
+
+`/LocoTester/app/build.gradle`
+
+    // [アプリケーションを動作させる為の管理画面設定例][Apps設定]にて入力したbundle_idを指定してください。
+    line7: applicationId "jp.beacrew.locotester"
+
+## 6.アプリケーション起動
 
 アプリケーションを実機にてビルドし、LocoTesterアプリケーションを起動します。
 ビーコン電波を拾うことで、捉えたビーコンの情報や設定したアクションなどがログ画面に表示されます。
