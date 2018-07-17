@@ -1,3 +1,7 @@
+## Android版LocoTesterサンプルソースコード
+
+https://github.com/beacrewjp/loco-sample-android/tree/master/LocoTester
+
 ## LocoTesterアプリケーションとは?
 
 LocoTesterアプリケーションは、LocoSDKについて一通りの機能を確認可能なアプリケーションとなっており、LocoSDKの実装例としても、ご利用頂けます。
