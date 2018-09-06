@@ -197,19 +197,12 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
     line20: static NSString *kSDKSecret = @"<ENTER YOUR SDK SECRET>";
 ```
 
-## 5.XcodeProjectの設定
+## 5.gradleファイルの設定
 
-1. pod install を実行し、Cocoapodsによりプロジェクトにライブラリを組み込む。  
- xcworkspaceファイルが生成されますので以降はこのファイルからプロジェクトを利用して下さい。  
- （Cocoapodsについての詳細はLocoSDKのマニュアルを参照して下さい）  
+`/LocoTutorial/app/build.gradle`
 
-2. Bundle Identifier の変更  
- Apps設定で指定した値にプロジェクト内の値を合わせます。  
-<img width="664" alt="2018-07-06 18 34 15" src="https://user-images.githubusercontent.com/19452145/42371825-87b0d7e8-814b-11e8-8013-6e91e05316a3.png">
-
-3. Team設定の変更  
- プロジェクトの TARGETS > Signing 内の Team の設定をお客様契約のApple Developer Programのアカウントに変更します。  
-<img width="635" alt="2018-07-06 18 34 26" src="https://user-images.githubusercontent.com/19452145/42373195-31623dd8-814f-11e8-8d74-75e45ee43587.png">
+    // [アプリケーションを動作させる為の管理画面設定例][Apps設定]にて入力したbundle_idを指定してください。
+    line8: applicationId "jp.beacrew.locotutorial"
 
 ## 6.アプリケーション起動
 
