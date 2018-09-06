@@ -1,3 +1,7 @@
+## Android版LocoTesterサンプルソースコード
+
+https://github.com/beacrewjp/loco-sample-android/tree/master/LocoTutorial
+
 ## LocoTutorialアプリケーションとは?
 
 LocoTutorialアプリケーションは、検知したビーコンに合わせWebViewを利用し
