@@ -190,11 +190,11 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
 
 ## 4.SDK SECRETの設定
 
-`/LocoTutorial/LocoTutorial/ViewController.m`
+`/LocoTutorial/app/src/main/java/jp/beacrew/locotutorial/MainActivity.java`
 
 ```
     // 以下"ENTER YOUR SDK SECRET"へ前段「SDK SECRETの取得」で取得したキーを入力してください
-    line20: static NSString *kSDKSecret = @"<ENTER YOUR SDK SECRET>";
+    line35: private String APIKEY ="ENTER YOUR SDK SECRET";
 ```
 
 ## 5.gradleファイルの設定
