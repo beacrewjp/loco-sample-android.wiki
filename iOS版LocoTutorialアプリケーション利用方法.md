@@ -146,7 +146,7 @@ name: Enter-Shop-B,  interval: 300, Param1[key: type, value: push], Param2[key: 
 7. IN ACTION枠にて、 Actionsにて作成を行なったアクションを選択
 5. 画面上の保存ボタンをクリックし設定保存
 
-#### 画面入力例1（利用クラスタ設定）
+#### 画面入力例1（利用クラスタ/利用リージョン設定）
 
 ![eca16903-01ba-4f76-a84b-591d7968bb11-2](https://user-images.githubusercontent.com/3189751/42010950-12879040-7acc-11e8-9fc6-16b274c5cafa.png)
 
