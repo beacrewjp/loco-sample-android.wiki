@@ -154,17 +154,17 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
 ビーコン電波を拾うことで、捉えたビーコンの情報や設定したアクションなどがログ画面に表示されます。
 また、管理画面にて設定等を変更することで、動作の変化を確認することが可能です。
 
-1. 起動後「KEY」ボタンをクリックし、SDK SECRETを入力します  
-![screenshot_20180706-144844](https://user-images.githubusercontent.com/3189751/42368372-d6a25e1c-8141-11e8-868d-90d7739dfe4e.png)
+1. 起動後「Initialize」ボタンをクリックし、設定情報を同期します。  
+![screenshot_20180918-121622](https://user-images.githubusercontent.com/3189751/45662563-5e0b5400-bb3d-11e8-9edc-3ffef56f77c5.png)
 
-2. 「初期化」ボタンをクリック  
-![screenshot_20180706-144932](https://user-images.githubusercontent.com/3189751/42368373-d6cca938-8141-11e8-893d-a9cf6f151236.png)
+2. 「Scan開始」ボタンをクリック。ビーコン電波をキャッチするとログが出力されます  
+![screenshot_20180918-121632](https://user-images.githubusercontent.com/3189751/45662564-5e0b5400-bb3d-11e8-8217-683801f41f56.png)
 
-3. 「Scan開始」ボタンをクリック。ビーコン電波をキャッチするとログが出力されます  
-![screenshot_20180706-144942](https://user-images.githubusercontent.com/3189751/42368375-d7038124-8141-11e8-83b4-6612c279cb9c.png)
+3. 「情報」ボタンをクリックすると、サーバから取得した各種設定値の閲覧が可能です。  
+![screenshot_20180918-121638](https://user-images.githubusercontent.com/3189751/45662565-5ea3ea80-bb3d-11e8-98a5-e8d25adf5fa1.png)
 
-4. 「情報」ボタンをクリックすると、サーバから取得した各種設定値の閲覧が可能です。  
-![screenshot_20180706-144950](https://user-images.githubusercontent.com/3189751/42368378-d72f4142-8141-11e8-9bda-e311dafb1f87.png)
+4. 下段タブメニューの「SIMULATOR」をクリックすると、ビーコン発信モードの利用が可能です。
+![screenshot_20180918-121644](https://user-images.githubusercontent.com/3189751/45662566-5ea3ea80-bb3d-11e8-86d5-89898ec4734b.png)
 
 ## その他
 
