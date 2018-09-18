@@ -155,16 +155,16 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
 また、管理画面にて設定等を変更することで、動作の変化を確認することが可能です。
 
 1. 起動後「Initialize」ボタンをクリックし、設定情報を同期します。  
-![screenshot_20180918-121622](https://user-images.githubusercontent.com/3189751/45662563-5e0b5400-bb3d-11e8-9edc-3ffef56f77c5.png)
+<img src="https://user-images.githubusercontent.com/3189751/45662563-5e0b5400-bb3d-11e8-9edc-3ffef56f77c5.png" width="400px">
 
 2. 「Scan開始」ボタンをクリック。ビーコン電波をキャッチするとログが出力されます  
-![screenshot_20180918-121632](https://user-images.githubusercontent.com/3189751/45662564-5e0b5400-bb3d-11e8-8217-683801f41f56.png)
+<img src="https://user-images.githubusercontent.com/3189751/45662564-5e0b5400-bb3d-11e8-8217-683801f41f56.png" width="400px">
 
 3. 「情報」ボタンをクリックすると、サーバから取得した各種設定値の閲覧が可能です。  
-![screenshot_20180918-121638](https://user-images.githubusercontent.com/3189751/45662565-5ea3ea80-bb3d-11e8-98a5-e8d25adf5fa1.png)
+<img src="https://user-images.githubusercontent.com/3189751/45662565-5ea3ea80-bb3d-11e8-98a5-e8d25adf5fa1.png" width="400px">
 
-4. 下段タブメニューの「SIMULATOR」をクリックすると、ビーコン発信モードの利用が可能です。
-![screenshot_20180918-121644](https://user-images.githubusercontent.com/3189751/45662566-5ea3ea80-bb3d-11e8-86d5-89898ec4734b.png)
+4. 下段タブメニューの「SIMULATOR」をクリックすると、ビーコン発信モードの利用が可能です。  
+<img src="https://user-images.githubusercontent.com/3189751/45662566-5ea3ea80-bb3d-11e8-86d5-89898ec4734b.png" width="400px">
 
 ## その他
 
