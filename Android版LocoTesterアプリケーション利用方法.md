@@ -163,7 +163,7 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
 3. 「情報」ボタンをクリックすると、サーバから取得した各種設定値の閲覧が可能です。  
 <img src="https://user-images.githubusercontent.com/3189751/45662565-5ea3ea80-bb3d-11e8-98a5-e8d25adf5fa1.png" width="400px">
 
-4. 下段タブメニューの「SIMULATOR」をクリックすると、ビーコン発信モードの利用が可能です。  
+4. 下段タブメニュー「SIMULATOR」をクリックすると、ビーコン発信モードの利用が可能です。  
 <img src="https://user-images.githubusercontent.com/3189751/45662566-5ea3ea80-bb3d-11e8-86d5-89898ec4734b.png" width="400px">
 
 ## その他
