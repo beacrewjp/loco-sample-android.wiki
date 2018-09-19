@@ -122,8 +122,8 @@ E-MAIL：support@beacrew.jp
 
 ### アプリケーションを利用する場合
 
-iOS,Androidの各ストアにて、BLE Scanner, Beacon Simulator等のビーコンシミュレーターアプリをダウンロードし
-UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行なってください。
+当LocoTesterアプリにてビーコンの送信機能がございますので、  
+ただし、１台の送信と受信は出来ませんので、送信側で１台、受信側で１台端末をご用意ください。
 
 ## 3.SDK SECRETの取得
 
