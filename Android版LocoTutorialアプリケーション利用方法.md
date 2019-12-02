@@ -217,4 +217,4 @@ UUID, Major, Minor値を設定の上、ビーコンのシミュレートを行�
 
 ### LocoSDKマニュアルリンク
 
-[LocoSDK iOS Manual](https://github.com/beacrewjp/loco-sdk-ios-distribution/wiki)
+[LocoSDK Android Manual](https://github.com/beacrewjp/loco-sdk-android-distribution/wiki)
