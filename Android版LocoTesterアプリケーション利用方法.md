@@ -29,7 +29,7 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 
 #### 画面入力例
 
-![dd27e92b-2e93-42c5-b4c6-5b496d455eb3](https://user-images.githubusercontent.com/3189751/42009751-b59afd5e-7ac6-11e8-927e-613d78aa01eb.png)
+![apps](https://user-images.githubusercontent.com/19451124/77027036-7e3cfd00-69d8-11ea-843d-b5faf3ae76ca.png)
 
 ### Beacons設定
 
@@ -47,24 +47,15 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 
 1. メニューよりClustersを選択し、画面内のCreateボタンをクリック
 2. NAME（クラスター名）を入力
+3. PARENTを設定（階層構造を持たないクラスターであれば無設定）
 3. TAGを設定（FACILITY）
+5. IMAGE(MAP画像）を設定（ビーコンの位置を設定しないのであれば無設定）
+6. クラスターにビーコンを設定（左ペインより右へドラッグ）
 4. 保存
 
 #### 画面入力例
 
-![1a40c4af-ecb5-4ea7-9fc5-80acac4075bb](https://user-images.githubusercontent.com/3189751/42010368-4d5a68c6-7ac9-11e8-897f-4b61ca427f8b.png)
-
-### Groups設定
-
-1. メニューよりClustersを選択し、画面内のCreateボタンをクリック
-2. NAME（グループ名）を入力
-3. TAGを選択（FACILITY）
-4. PARENTクラスターを選択（Clusters設定にて登録したデータ）
-5. 保存
-
-#### 画面入力例
-
-![2315d3b7-ce97-4573-a255-93b64e3c4b81](https://user-images.githubusercontent.com/3189751/42010445-99570680-7ac9-11e8-8f96-9e90b42012e4.png)
+![image](https://user-images.githubusercontent.com/19451124/77029382-ebec2780-69de-11ea-94b9-ae15fcbff1f8.png)
 
 ### Regions設定
 
@@ -76,7 +67,7 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 
 #### 画面入力例
 
-![3cbab342-5b66-4355-8a2d-3bae706064fc](https://user-images.githubusercontent.com/3189751/42010771-37532200-7acb-11e8-9461-bf3f398446d2.png)
+![image](https://user-images.githubusercontent.com/19451124/77034826-4a6cd200-69ee-11ea-9f63-4cb24bbd7dc2.png)
 
 ### Actions設定
 
@@ -88,30 +79,24 @@ LocoTesterアプリケーションは、LocoSDKについて一通りの機能を
 
 #### 画面入力例
 
-![85b33a50-5c06-442d-8c5b-9dee081e2f53](https://user-images.githubusercontent.com/3189751/42010827-7a5f1752-7acb-11e8-92de-17756c0fe694.png)
+![image](https://user-images.githubusercontent.com/19451124/77035001-c6ffb080-69ee-11ea-82e8-01f452aa2a95.png)
 
 ### 構成管理設定
 
 1. メニューよりAppsを選択し、画面内のBUILD STRUCTUREボタンをクリック
-2. 上段のグループ設定にて、作成したグループを左枠から右枠へ移動
+2. 上段のクラスタ設定にて、作成したクラスタを左枠から右枠へ移動
 3. 下段のリージョン設定にて、作成したリージョンを左枠から右枠へ移動
-3. 2にて移動したグループのクラスタ設定ボタンをクリック
-4. ビーコンを左枠から右枠へ移動し保存
-6. 3にて移動したリージョンの設定ボタンをクリック
-7. IN ACTION枠にて、 Actionsにて作成を行なったアクションを選択
-5. 画面上の保存ボタンをクリックし設定保存
+4. 3にて移動したリージョンの設定ボタンをクリック
+5. IN ACTION枠にて、 Actionsにて作成を行なったアクションを選択
+6. 画面上の保存ボタンをクリックし設定保存
 
 #### 画面入力例1（利用クラスタ設定）
 
-![eca16903-01ba-4f76-a84b-591d7968bb11-2](https://user-images.githubusercontent.com/3189751/42010950-12879040-7acc-11e8-9fc6-16b274c5cafa.png)
+![image](https://user-images.githubusercontent.com/19451124/77036443-89048b80-69f2-11ea-8026-eb17654ea654.png)
 
-#### 画面入力例2（利用ビーコン設定）
+#### 画面入力例2（リージョンアクション設定）
 
-![fc4167a8-2333-4c00-87d5-2c0febbd4a41-2](https://user-images.githubusercontent.com/3189751/42011016-632e0d8a-7acc-11e8-8abf-2a611bc94532.png)
-
-#### 画面入力例3（リージョンアクション設定）
-
-![1c175d7a-8dbc-4378-a8f2-dfcb5c776d03-2](https://user-images.githubusercontent.com/3189751/42011071-b59b0de8-7acc-11e8-9914-0ba09f427032.png)
+![image](https://user-images.githubusercontent.com/19451124/77036493-a174a600-69f2-11ea-882b-eac026bb4e2f.png)
 
 ## 2.ビーコンの用意
 
