@@ -1,4 +1,4 @@
-## Android版LocoTesterサンプルソースコード
+## Android版LocoTutorialサンプルソースコード
 
 https://github.com/beacrewjp/loco-sample-android/tree/master/LocoTutorial
 
@@ -34,7 +34,7 @@ LocoTutorialアプリケーションは、検知したビーコンに合わせWe
 
 #### 画面入力例
 
-![2018-09-06 15 40 33](https://user-images.githubusercontent.com/3189751/45139591-3934e980-b1eb-11e8-8499-8fd7268b3761.png)
+![image](https://user-images.githubusercontent.com/19451124/77046384-3af98300-6a06-11ea-8289-5635a9396e6b.png)
 
 ### 1-b.Beacons設定
 
@@ -60,38 +60,37 @@ name：beacon4, uuid:dc3cea98-0554-4b08-8785-e5d47a461aa1, major:200, minor:2
 ![2018-09-06 15 48 11](https://user-images.githubusercontent.com/3189751/45139928-51593880-b1ec-11e8-9919-3d7f85ce041d.png)
 
 ### 1-c.Clusters設定
-
+親クラスター
 1. メニューよりClustersを選択し、画面内のCreateボタンをクリック
 2. NAME（クラスター名）を入力
 3. TAGを設定
 4. 保存
+   
+子クラスター
+1. メニューよりClustersを選択し、画面内のCreateボタンをクリック
+2. NAME（クラスター名）を入力
+3. PARENTを設定（親クラスターを設定）
+4. TAGを設定
+5. IMAGE(MAP画像）を設定（ビーコンの位置を設定しないのであれば無設定）
+6. クラスターにビーコンを設定（左ペインより右へドラッグ）
+7. 保存
 
 * Cluster設定は3件編集が必要になります。
 
 ```
 > 設定例
 
-設定1：店舗A向け（親クラスタタグ[Facility]で登録）
-設定2：フロア1向け（子クラスタタグ[Floor]で登録）
-設定3：フロア2向け（子クラスタタグ[Floor]で登録）
+設定1：店舗A向け（親クラスターで登録）
+設定2：フロア1向け（子クラスターで登録）
+設定3：フロア2向け（子クラスターで登録）
 ```
 
 #### 画面入力例
+親クラスター
+![image](https://user-images.githubusercontent.com/19451124/77271809-f5cd9d80-6cf2-11ea-9a5e-48bee8a0455f.png)
 
-![1a40c4af-ecb5-4ea7-9fc5-80acac4075bb](https://user-images.githubusercontent.com/3189751/42010368-4d5a68c6-7ac9-11e8-897f-4b61ca427f8b.png)
-
-### 1-d.Groups設定
-
-1. メニューよりClustersを選択し、画面内のCreateボタンをクリック
-2. NAME（グループ名）を入力
-3. TAGを選択（FACILITY）
-4. PARENTクラスタを選択（Clusters設定にて登録した親クラスタデータ1件）
-5. CHILDRENクラスタを選択（Clusters設定にて登録した子クラスタデータ2件）
-5. 保存
-
-#### 画面入力例
-
-![2315d3b7-ce97-4573-a255-93b64e3c4b81](https://user-images.githubusercontent.com/3189751/42010445-99570680-7ac9-11e8-8f96-9e90b42012e4.png)
+子クラスター
+![image](https://user-images.githubusercontent.com/19451124/77273654-79898900-6cf7-11ea-8ea3-63fab7ded77d.png)
 
 ### 1-e.Regions設定
 
@@ -142,30 +141,32 @@ name: Enter-Shop-B,  interval: 300, Param1[key: type, value: push], Param2[key: 
 ### 1-g.構成管理設定
 
 1. メニューよりAppsを選択し、画面内のBUILD STRUCTUREボタンをクリック
-2. 上段のグループ設定にて、作成したグループを左枠から右枠へ移動
+2. 上段のクラスタ設定にて、作成したクラスタを左枠から右枠へ移動
 3. 下段のリージョン設定にて、作成したリージョンを左枠から右枠へ移動
-3. 2にて移動したグループのクラスタ設定ボタンをクリック
-4. ビーコンを左枠から右枠へ移動し保存
-6. 3にて移動したリージョンの設定ボタンをクリック
-7. IN ACTION枠にて、 Actionsにて作成を行なったアクションを選択
-5. 画面上の保存ボタンをクリックし設定保存
+4. 2にて移動したクラスタのクラスタ設定ボタンをクリック
+5. クラスタに設定済みのビーコン一覧が表示されるのでビーコン設定ボタンをクリック
+6. ACTION枠にて、 Actionsにて作成を行なったアクションを選択(ビーコンアクション）
+7. 3にて移動したリージョンの設定ボタンをクリック
+8. ACTION枠にて、 Actionsにて作成を行なったアクションを選択（リージョンアクション）
+9. 画面上の保存ボタンをクリックし設定保存
 
-#### 画面入力例1（利用クラスタ/利用リージョン設定）
+#### 画面入力例1
+利用クラスタ設定
+![image](https://user-images.githubusercontent.com/19451124/77286473-a13c1980-6d16-11ea-92be-010a1942c1b3.png)
 
-![eca16903-01ba-4f76-a84b-591d7968bb11-2](https://user-images.githubusercontent.com/3189751/42010950-12879040-7acc-11e8-9fc6-16b274c5cafa.png)
+利用リージョン設定
+![image](https://user-images.githubusercontent.com/19451124/77286571-df393d80-6d16-11ea-8883-aca155b544fb.png)
 
-#### 画面入力例2（利用ビーコン設定）
+#### 画面入力例2（ビーコンアクション設定）
 
-![_2018-09-06_15_53_32](https://user-images.githubusercontent.com/3189751/45140277-39ce7f80-b1ed-11e8-838c-5910c99b94f9.png)
+各ビーコンの設定ボタン（歯車マーク）をクリックして、それぞれにアクションを割り当てます
+![image](https://user-images.githubusercontent.com/19451124/77286781-57076800-6d17-11ea-8c08-5317f9218b0a.png)
 
-#### 画面入力例3（ビーコンアクション設定）
+![image](https://user-images.githubusercontent.com/19451124/77286859-88803380-6d17-11ea-9dcc-556655e29397.png)
 
-画面入力例２の各ビーコンの設定ボタン（歯車マーク）をクリックして、それぞれにアクションを割り当てます
-![_2018-09-06_16_06_10](https://user-images.githubusercontent.com/3189751/45140806-f543e380-b1ee-11e8-9a20-9251cd67b62e.png)
-
-#### 画面入力例4（リージョンアクション設定）
-
-![1c175d7a-8dbc-4378-a8f2-dfcb5c776d03-2](https://user-images.githubusercontent.com/3189751/42011071-b59b0de8-7acc-11e8-9914-0ba09f427032.png)
+#### 画面入力例3（リージョンアクション設定）
+各リージョンの設定ボタン（歯車マーク）をクリックして、それぞれにアクションを割り当てます
+![image](https://user-images.githubusercontent.com/19451124/77286949-c9784800-6d17-11ea-93c7-844afafed342.png)
 
 ## 2.ビーコンの用意
 
